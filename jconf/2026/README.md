@@ -6,9 +6,9 @@
 
 **28 de noviembre de 2026** · SOHO Plus, Lima
 
-[**Descargar el libro en PDF**](https://raw.githubusercontent.com/java-user-group-peru/java-user-group-peru/574b312f56d4876ada9f572e8993930507dc2356/jconf/2026/Libro-JConf-Peru-2026.pdf) · [Agenda de las 20 sesiones](https://www.jconfperu.com/agenda/) · [Directorio de ponentes](https://www.jconfperu.com/speakers/)
+[**Leer el libro en GitHub**](https://github.com/java-user-group-peru/java-user-group-peru/blob/main/jconf/2026/Libro-JConf-Peru-2026.pdf) · [Agenda de las 20 sesiones](https://www.jconfperu.com/agenda/) · [Directorio de ponentes](https://www.jconfperu.com/speakers/)
 
-Para usar el índice interactivo, descarga el archivo y ábrelo en un lector de PDF. También puedes consultar los materiales directamente en esta página.
+Lee las 78 páginas en el visor de GitHub. Aquí tienes los enlaces a las presentaciones, el código y los perfiles de los ponentes.
 
 ## Presentaciones y código
 
