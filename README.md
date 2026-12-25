@@ -5,7 +5,7 @@
 <p align="center">
   <strong>Comunidad Java del Perú</strong><br>
   <a href="https://www.jconfperu.com/">JConf Perú</a> &nbsp; · &nbsp;
-  <a href="https://github.com/java-user-group-peru/java-user-group-peru/blob/main/jconf/2026/Libro-JConf-Peru-2026.pdf">Libro 2026</a> &nbsp; · &nbsp;
+  <a href="https://raw.githubusercontent.com/java-user-group-peru/java-user-group-peru/main/jconf/2026/Libro-JConf-Peru-2026.pdf">Descargar libro 2026</a> &nbsp; · &nbsp;
   <a href="https://linktr.ee/perujug">Próximos encuentros</a>
 </p>
 
@@ -14,13 +14,14 @@
 <table>
   <tr>
     <td width="28%" align="center">
-      <a href="https://github.com/java-user-group-peru/java-user-group-peru/blob/main/jconf/2026/Libro-JConf-Peru-2026.pdf"><img src="assets/jconf-peru-2026.png" width="100%" alt="Portada del libro de JConf Perú 2026 con la foto de la comunidad"></a>
+      <a href="https://raw.githubusercontent.com/java-user-group-peru/java-user-group-peru/main/jconf/2026/Libro-JConf-Peru-2026.pdf"><img src="assets/jconf-peru-2026.png" width="100%" alt="Portada del libro de JConf Perú 2026 con la foto de la comunidad"></a>
     </td>
     <td width="72%" valign="middle">
       <strong>Lo que vimos en las charlas</strong><br>
       <sub>28 de noviembre de 2026 · SOHO Plus, Lima</sub>
       <p>¿Cuándo conviene usar Virtual Threads en lugar de WebFlux? ¿Cómo cambiar de modelo de IA sin tocar el dominio? El libro reúne seis experiencias de la conferencia, la agenda de las 20 sesiones y el código de los ponentes.</p>
-      <a href="https://github.com/java-user-group-peru/java-user-group-peru/blob/main/jconf/2026/Libro-JConf-Peru-2026.pdf"><strong>Abrir el libro en PDF</strong></a> · 78 páginas
+      <a href="https://raw.githubusercontent.com/java-user-group-peru/java-user-group-peru/main/jconf/2026/Libro-JConf-Peru-2026.pdf"><strong>Descargar el libro en PDF</strong></a> · 78 páginas<br>
+      <a href="https://github.com/java-user-group-peru/java-user-group-peru/blob/main/jconf/2026/README.md"><strong>Consultar los enlaces del libro</strong></a>
     </td>
   </tr>
 </table>
@@ -32,7 +33,7 @@
 | --- | --- |
 | 3–8 | Seis experiencias sobre Java, IA y seguridad |
 | 9–10 | Agenda de las 20 sesiones y sus ponentes |
-| 11–12 | Tres presentaciones y seis repositorios de código |
+| 11–12 | [Tres presentaciones y seis repositorios de código](https://github.com/java-user-group-peru/java-user-group-peru/blob/main/jconf/2026/README.md) |
 | 13 | Álbum de fotos y contacto con la comunidad |
 | 15–49 | El modelo es un detalle · Sergio Perez Ruiz |
 | 50–66 | OpenFGA y ReBAC · Maicol Ruidíaz Bello |
